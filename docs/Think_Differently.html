@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Butterfly: think differently, build accordingly</title>
+<meta name="claude:search" content="Interactive pitch page for Butterfly, a stability layer that keeps long-running AI steady, in character and safe. Features a looping 30-second drift animation, a tap-through explorer of the architecture layers with honest status labels, and an audience selector for researchers, developers, companies and partners. Similar to a startup landing page for an AI safety project.">
+<style>
+:root{--bg:#eef3f0;--pa:#fbfdfc;--ink:#14302f;--mu:#4c6664;--li:#c9d8d4;--te:#1f6f6b;--wi:#c27d0e;--so:#dcebe7;--bad:#b3261e;--ok:#1d7a4a;--se:Georgia,"Iowan Old Style",serif;--sa:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1c1b;--pa:#162827;--ink:#e3efec;--mu:#9db8b4;--li:#2c4643;--te:#6cc3bb;--wi:#e8a93a;--so:#1d3634;--bad:#ff8a80;--ok:#6fd49b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1c1b;--pa:#162827;--ink:#e3efec;--mu:#9db8b4;--li:#2c4643;--te:#6cc3bb;--wi:#e8a93a;--so:#1d3634;--bad:#ff8a80;--ok:#6fd49b;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 var(--sa)}
+main{max-width:920px;margin:0 auto;padding:56px 22px 24px}
+h1,h2,h3{font-family:var(--se);font-weight:600;line-height:1.15;margin:0}
+h1{font-size:clamp(2.4rem,7vw,4.2rem);letter-spacing:-.015em}h2{font-size:clamp(1.6rem,4vw,2.2rem);margin:68px 0 12px}h3{font-size:1.15rem;margin:0 0 4px}
+p{margin:0 0 14px}a{color:var(--te)}.lede{font:1.3rem/1.5 var(--se);color:var(--mu);max-width:34em;margin:18px 0 26px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:10px;font-weight:700;text-decoration:none;margin:0 10px 10px 0;border:2px solid var(--te)}
+.btn.p{background:var(--te);color:var(--pa)}.btn.s{color:var(--te)}
+.box{background:var(--pa);border:1px solid var(--li);border-radius:12px;padding:18px 20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.box p{margin:0;font-size:.98rem}
+.chip{display:inline-block;font-size:.8rem;font-weight:700;padding:3px 11px;border-radius:99px;margin-bottom:8px}
+.c1{background:var(--ok);color:var(--pa)}.c2{background:var(--wi);color:#1b1200}.c3{background:var(--so);color:var(--te);border:1px solid var(--te)}
+svg{display:block;width:100%;height:auto}.lg{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:.9rem;color:var(--mu);margin-top:8px}.lg i{display:inline-block;width:22px;height:3px;margin-right:6px;vertical-align:middle}
+.st{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:8px;font-weight:600}.bad{color:var(--bad)}.ok{color:var(--ok)}
+.prog{height:5px;background:var(--so);border-radius:3px;margin-top:8px;overflow:hidden}.prog i{display:block;height:100%;background:var(--te)}.cap{font-size:.9rem;color:var(--mu);margin:8px 0 0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tabs button{font:600 1rem var(--sa);min-height:48px;padding:8px 16px;border-radius:10px;border:1px solid var(--te);background:var(--pa);color:var(--te);cursor:pointer;text-align:left}
+.tabs button[aria-pressed="true"]{background:var(--te);color:var(--pa)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--wi);outline-offset:2px}
+.q{font:1.5rem/1.35 var(--se);border-left:4px solid var(--wi);padding-left:20px;margin:26px 0}
+ul{padding-left:1.2em}li{margin-bottom:6px}footer{max-width:920px;margin:0 auto;padding:30px 22px 48px;color:var(--mu);font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<section>
+<h1>Think differently, build accordingly.</h1>
+<p class="lede">Butterfly is a stability layer for long-running AI. It keeps a model steady, in character, and safe over long conversations, by correcting drift from the inside instead of fencing it in from the outside.</p>
+<a class="btn p" href="#sim">See it work</a><a class="btn s" href="#join">Work with me</a>
+</section>
+
+<h2 id="sim">AI models drift. Butterfly keeps them steady.</h2>
+<div class="box">
+<svg viewBox="0 0 700 220" preserveAspectRatio="none" role="img" aria-label="Animated chart: the uncorrected line climbs until it pegs at the top while the Butterfly line stays near the baseline. Loops every 30 seconds.">
+<line x1="0" y1="110" x2="700" y2="110" stroke="var(--mu)" stroke-width="1.5" stroke-dasharray="6 6" vector-effect="non-scaling-stroke"/>
+<path id="p0" fill="none" stroke="var(--wi)" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path id="p1" fill="none" stroke="var(--te)" stroke-width="3" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>
+<div class="lg"><span><i style="background:var(--wi)"></i>No correction</span><span><i style="background:var(--te)"></i>With Butterfly</span><span>Dashed: baseline</span></div>
+<div class="st"><span>No correction: <span id="s0">Drifting</span></span><span class="ok">With Butterfly: steady</span><span id="clk" style="color:var(--mu)"></span></div>
+<div class="prog"><i id="bar"></i></div>
+<p class="cap">An illustration of the idea, not measured data. Both lines get the same random pushes. It runs 30 seconds, then resets.</p></div>
+
+<h2>Why now</h2>
+<p>AI is moving from answering one question to running for hours and weeks. Fixed rules can be argued around, and they can’t tell when they’ve stopped fitting. A system that is the only judge of its own health has a blind spot. Long-running AI needs a stability layer.</p>
+<div class="grid">
+<div class="box"><h3>Rules that earn their place</h3><p>Every behavioral rule has a strength. It grows when it helps and fades when it doesn’t.</p></div>
+<div class="box"><h3>A persona that stays itself</h3><p>A periodic check pulls personality traits back before they run away.</p></div>
+<div class="box"><h3>Learn only when it’s needed</h3><p>Good responses skip learning. Only poor ones trigger new rules, so the rule set never bloats.</p></div></div>
+<p class="cap" style="margin-top:12px">It sits above the model, so there’s no retraining and it works with any LLM. The prototype runs on a single consumer GPU.</p>
+
+<h2>The whole package</h2>
+<p>Tap a layer to see what it is and how far along it is. The statuses are honest.</p>
+<div class="tabs" id="lt" role="group" aria-label="Architecture layers"></div>
+<div class="box" id="ld" aria-live="polite"></div>
+
+<h2>What it means for you</h2>
+<div class="tabs" id="at" role="group" aria-label="Choose your role"></div>
+<div class="box" id="ad" aria-live="polite"></div>
+
+<h2>Where things honestly stand</h2>
+<div class="grid">
+<div class="box"><h3>Working today</h3><ul><li>A prototype of the loop with drift measurement</li><li>Two personas on local models</li><li>The core methods, published in a white paper</li></ul></div>
+<div class="box"><h3>Not yet shown</h3><ul><li>Resistance to determined attackers</li><li>Results at scale or on larger models</li><li>Independent replication</li></ul></div></div>
+<p class="cap" style="margin-top:12px">A structured ablation study is planned to measure what each part contributes. This is an architecture to test, not a finished solution.</p>
+
+<h2>The vision</h2>
+<p>Safety shouldn’t be a fence around an AI. It should be part of how it holds its own character, watched from the outside by small, simple checkers, with a leash that never fully comes off. Nothing human-made deserves complete trust, so the goal is a system designed for fallibility, not perfection.</p>
+<div class="q">Jobs showed us how to think differently. Woz showed us it takes engineering to make it real. It takes both.</div>
+
+<h2 id="join">Work with me</h2>
+<p>The most useful thing you can send is “here’s where it breaks.” Pick the role above that fits, then get in touch.</p>
+<p><b>[add contact]</b> · [add white paper link] · [add GitHub link]</p>
+</main>
+<footer>Butterfly, by Rich (BattleRezd).</footer>
+<script>
+const $=s=>document.querySelector(s);
+(function(){const N=150,T=30000,G=2500;let A,B,t0;const p0=$("#p0"),p1=$("#p1");
+function gen(){A=[];B=[];let a=0,b=0;for(let i=0;i<N;i++){const k=(Math.random()-.5)*10+1.2;a=Math.max(-100,Math.min(100,a+k));b=b*.82+k*.6;A.push(a);B.push(b)}t0=performance.now()}
+function d(r,n){let s="";for(let i=0;i<n;i++)s+=(i?"L":"M")+(700*i/(N-1)).toFixed(1)+" "+(110-r[i]).toFixed(1);return s}
+function draw(n,sec){p0.setAttribute("d",d(A,n));p1.setAttribute("d",d(B,n));const pg=n>0&&A[n-1]>=100,s=$("#s0");s.textContent=pg?"Pegged at the limit":"Drifting";s.className=pg?"bad":"";$("#clk").textContent="t = "+sec+"s of 30s";$("#bar").style.width=(n/N*100)+"%"}
+gen();if(matchMedia("(prefers-reduced-motion: reduce)").matches){draw(N,30);return}
+function f(now){let t=now-t0;if(t>T+G){gen();t=0}draw(Math.min(N,Math.floor(t/T*N)),Math.min(30,Math.floor(t/1000)));requestAnimationFrame(f)}requestAnimationFrame(f)})();
+function picker(tabsEl,detEl,items,render){tabsEl.innerHTML=items.map((x,i)=>`<button aria-pressed="${i?"false":"true"}" data-i="${i}">${x.t}</button>`).join("");
+const show=i=>{[...tabsEl.children].forEach((b,j)=>b.setAttribute("aria-pressed",j===i));detEl.innerHTML=render(items[i])};
+tabsEl.onclick=e=>{const b=e.target.closest("button");if(b)show(+b.dataset.i)};show(0)}
+picker($("#lt"),$("#ld"),[
+{t:"1. The brain",c:"c1",s:"Working prototype",h:"A self-correcting core",p:"Three cooperating methods keep behavior steady: reinforced rules, a periodic personality check, and a gate that learns only when something goes wrong. Built and running on local models."},
+{t:"2. Made visible",c:"c2",s:"Partly built",h:"Transparent by design",p:"The framework’s internal state, such as active rules and traits, is meant to be visible next to the conversation. A live drift meter is part of the next iteration."},
+{t:"3. Immune-system layer",c:"c2",s:"Draft design",h:"Small checkers that watch the brain and each other",p:"A layer of simple, limited monitors with no central boss, built to fail safe so a broken checker can’t quietly fail. The design is written up in a companion paper and has not been built yet."},
+{t:"4. Sandboxed self-repair",c:"c3",s:"Future, deliberately deferred",h:"Propose, test, then a human approves",p:"Eventually the system could suggest fixes to its own low-risk parts, tested in isolation, while the core stays locked. Nothing like this gets built until the layer before it is proven."}],
+x=>`<span class="chip ${x.c}">${x.s}</span><h3>${x.h}</h3><p>${x.p}</p>`);
+picker($("#at"),$("#ad"),[
+{t:"Researchers & labs",g:"Two papers, a reference design with exact parameters, and a structured test plan.",a:"Read them and tell me where they break."},
+{t:"Developers",g:"A model-agnostic orchestration layer in Python and FastAPI that you can run on your own machine.",a:"Run it, report what you find, and build modules."},
+{t:"Companies",g:"A candidate way to keep a chatbot persona steady and auditable over long conversations.",a:"A small pilot to test it in your setting, with honest results."},
+{t:"Partners & funders",g:"An architect-led project with a clear roadmap and a written list of its own known risks.",a:"A conversation about how to build it properly, on fair terms."}],
+x=>`<h3>What you get</h3><p>${x.g}</p><h3 style="margin-top:14px">What I’m asking for</h3><p>${x.a}</p>`);
+</script>
+</body>
+</html>
